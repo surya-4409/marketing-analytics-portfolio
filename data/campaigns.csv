@@ -1,0 +1,15 @@
+campaign_id,campaign_name,channel,start_date,end_date,budget,total_clicks,total_conversions,total_revenue
+ C0001,Newsletter_Jan,Email,2024-01-01,2024-03-31,5624.81,null,138,17260
+C0002,Promo_Email_Feb,Email,2024-01-01,2024-03-31,37419.75,563,32,4349.43
+C0003,Welcome_Series,Email,2024-01-01,2024-03-31,15592.01,2583,227,27708.25
+C0004,Facebook_Ads_Q1,Social Media,2024-01-01,2024-03-31,23613.81,2657,153,20562.69
+C0005,Instagram_Stories,Social Media,2024-01-01,2024-03-31,13290.7 USD,4133,160,28758.78
+c0006,LinkedIn_Campaign,Social Media,2024-01-01,2024-03-31,34761.57,3191,117,28049.08
+c0007,Google_Brand,Paid Search,2024-01-01,2024-03-31,46498.65,2845,142,33093.04
+C0008,Google_Generic,Paid Search,2024-01-01,2024-03-31,25307.48,2942.0,163,14824.73
+C0009,  Bing_Search  ,Paid Search,2024-01-01,2024-03-31,16326.97 USD,2163,139,16149.28
+C0010,Retargeting_Banner,Display,2024-01-01,2024-03-31,33029.32,3022,85,8091.82
+C0011,Awareness_Display,Display,2024-01-01,2024-03-31,32220.1,1866,34,7606.04
+0012,SEO_Traffic,Organic Search,2024-01-01,2024-03-31,9038.19,4376,261,27553.19
+C0013,Partner_Sites,Referral,2024-01-01,2024-03-31,50429.01,18862,5,274.53
+C0014 ,Affiliate_Network,Referral,2024-01-01,2024-03-31,12797.26,4184,207,38504.27
